@@ -2,6 +2,8 @@
 
 Tohid Atashbar. Version v1.0, 12 December 2026. Not yet peer reviewed.
 
+Archived on Zenodo: https://doi.org/10.5281/zenodo.25134285 (all versions). Version 1.0: https://doi.org/10.5281/zenodo.25134286 .
+
 ## What this is
 
 A paper (`paper/identifying_deviator.pdf`, with its LaTeX source `paper/identifying_deviator.tex`) and the programs
