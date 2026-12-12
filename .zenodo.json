@@ -1,0 +1,126 @@
+{
+  "title": "Identifying a Deviator in a Coalition: Sharp False-Blame Bounds and an Application to Stochastic Games",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "publication_date": "2026-12-12",
+  "creators": [
+    {
+      "name": "Atashbar, Tohid",
+      "orcid": "0009-0006-9907-2777"
+    }
+  ],
+  "description": "<p>Can a public record of play identify a deviator when several players coordinate their deviations? Fix a prescribed profile of independent behavioral strategies and a bad event of probability p under it. When the event occurs, one likelihood rule names a player; it uses neither the deviating coalition nor its size. Against every coalition of size k and every strategy of that coalition, the probability of naming a given honest player is at most p^(1/(k+1)); a randomized label gives p^(1/(k+1))/(k+1). The exponent and the deterministic constant are sharp for every k, and the randomized constant is sharp when all but one player may deviate. For that case this answers a question in the first version of the work of Alon, Gunby, He, Shmaya and Solan on identifying a single deviator. The rule is computed by backward recursion, allows public stochastic transitions, and extends to Borel events. In finite stochastic games in which realized actions are observed but mixing probabilities are not, the rule transfers payoffs of discounted approximate Nash equilibria that absorb well before the discount horizon to uniform equilibrium payoffs; this is the discounted counterpart of a recent finite-horizon result proved by the same construction. In recursive games the opposite endpoint and mixtures without a critical timescale transfer as well. The same tools give another proof of a recent result: in finite recursive games the limits of terminal-payoff approximate equilibrium payoffs are exactly the uniform equilibrium payoffs. Finally, for every intermediate discounted absorption level there is a three-player quitting game with positive rewards in which every sequence of stationary discounted equilibria has that level and converges to a payoff that no sequence of long-run approximate equilibria approaches.</p><p><strong>Status.</strong> Version v1.0. Not yet peer reviewed. Theorem 1, Propositions 2 to 4, Corollary 5, Lemmas 6 to 8, Theorem 9, Proposition 10, Corollary 11 with its example and Proposition 12 are proved in the text; the proofs contain no computer-assisted step. Quoted and not proved: Lemma 4.5 of Neyman's preprint arXiv:2612.15000 (version 1 of 9 December 2026, recent), the abstract Mertens-Neyman estimate behind the uniform punishments, which that preprint attributes to Mertens and Neyman (1981) and Neyman (2003), and on which Theorem 9, Proposition 10 and one inclusion of Corollary 11 rest; Lemma 4.1 of the same preprint; the existence of stationary discounted equilibria (Fink 1964; Takahashi 1964); the classical orders of the probability of no return of the simple random walk. Earlier work: for one deviator, blame functions, the tightness example, the halving remark and the Borel-Cantelli device are due to Alon, Gunby, He, Shmaya and Solan; stochastic transitions as moves of nature are in Flesch and Solan (Remark 4.11); the finite-horizon counterpart of the fast-absorption result and the equality of terminal and uniform equilibrium payoffs in recursive games, with its example, are in the public repository bocowgill-collaborations/uniform-nash-payoff-existence-in-finite-stochastic-games (10 December 2026), and are credited in the text. The first version was checked in four separate AI-assisted proof checks, one check of the programs and one check of earlier work; none found a false statement; the text now writes out the proofs that were outlined, moves the exact constants for Borel events into the proof of Theorem 1, and adds the credits. The programs and their saved outputs are at https://github.com/tatashbar/identifying-deviator-coalition, in the folder code/, whose README gives the command of each program and what it checks.</p><p><strong>Limits.</strong> Theorem 1 protects each honest player but does not identify the coalition; for randomized rules with k < n-1 the gap between the constants 1/n and 1/(k+1) is open. The explicit random-walk rules cover walks of a fixed number of steps. The stochastic-game results concern finite games, unilateral deviations and punishments that are not subgame perfect; they do not cover the critical timescale and do not settle existence of uniform equilibrium payoffs. Corollary 11 is not new. The programs check finite instances only. The checks share the limits of AI-assisted checking.</p><p><strong>How this work was carried out.</strong> The modeling work in this paper was carried out by the author with the use of two AI systems, Astra 6.2 (OpenAI) and Claude Fable 5.2 (Anthropic), inside his own AI modeling tool, Economic Modeling Studio (\"The Studio\"), https://github.com/tatashbar/Economic-Modeling-Studio, under the author's direction and step-by-step guidance. The author chose the problem, directed the work at each stage, decided which results to pursue and set the standards of verification. Under that direction the blame rule, the bounds, the transfer results and the first version of the text and programs were obtained mainly with Astra 6.2; Claude Fable 5.2 carried out the independent checks of the proofs, reran the programs, searched for earlier work and made the corrections that came out of the checks (credits to earlier work, written-out proofs, corrected citations). The author is responsible for the content and for any errors. The results have not yet been peer reviewed.</p><p>The views expressed are those of the author and do not necessarily represent the views of the IMF, its Executive Board, or IMF management.</p><p>Licence: paper and saved outputs CC BY 4.0; programs MIT.</p>",
+  "keywords": [
+    "deviation identification",
+    "coalitions",
+    "likelihood ratios",
+    "stochastic games",
+    "uniform equilibrium"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.1214/24-AAP2077",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.4230/LIPIcs.ITCS.2024.36",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.32917/hmj/1206139508",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.32917/hmj/1206139509",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1287/moor.2023.1385",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/BF01263273",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/978-94-010-0189-2_11",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/s00182-015-0497-3",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1287/moor.24.3.669",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1017/9781009029704",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1287/moor.2025.1326",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/BF01770978",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/BF01254293",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/BF01769259",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:2203.03744",
+      "relation": "cites",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2603.05619",
+      "relation": "cites",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2601.05427",
+      "relation": "cites",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2612.15000",
+      "relation": "cites",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2512.04306",
+      "relation": "cites",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2208.12096",
+      "relation": "cites",
+      "scheme": "arxiv"
+    }
+  ],
+  "access_right": "open",
+  "language": "eng",
+  "license": "cc-by-4.0",
+  "version": "v1.0"
+}

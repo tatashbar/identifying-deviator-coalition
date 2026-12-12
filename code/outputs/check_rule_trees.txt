@@ -1,0 +1,46 @@
+backward induction == brute-force enumeration of pure adaptive plans on 62 cases
+sharp example n=2 k=1 r=1/3: p=1/9, worst det=1/3 (bound p^(1/(k+1))=1/3), worst rnd=1/6 (bound 1/3/2=1/6, lower bound r/n=1/6)
+sharp example n=2 k=1 r=1/10: p=1/100, worst det=1/10 (bound p^(1/(k+1))=1/10), worst rnd=1/20 (bound 1/10/2=1/20, lower bound r/n=1/20)
+sharp example n=3 k=1 r=1/3: p=1/9, worst det=1/3 (bound p^(1/(k+1))=1/3), worst rnd=1/7 (bound 1/3/2=1/6, lower bound r/n=1/9)
+sharp example n=3 k=1 r=1/10: p=1/100, worst det=1/10 (bound p^(1/(k+1))=1/10), worst rnd=1/21 (bound 1/10/2=1/20, lower bound r/n=1/30)
+sharp example n=3 k=2 r=1/3: p=1/27, worst det=1/3 (bound p^(1/(k+1))=1/3), worst rnd=1/9 (bound 1/3/3=1/9, lower bound r/n=1/9)
+sharp example n=3 k=2 r=1/10: p=1/1000, worst det=1/10 (bound p^(1/(k+1))=1/10), worst rnd=1/30 (bound 1/10/3=1/30, lower bound r/n=1/30)
+sharp example n=4 k=1 r=1/3: p=1/9, worst det=1/3 (bound p^(1/(k+1))=1/3), worst rnd=1/8 (bound 1/3/2=1/6, lower bound r/n=1/12)
+sharp example n=4 k=1 r=1/10: p=1/100, worst det=1/10 (bound p^(1/(k+1))=1/10), worst rnd=1/22 (bound 1/10/2=1/20, lower bound r/n=1/40)
+sharp example n=4 k=2 r=1/3: p=1/27, worst det=1/3 (bound p^(1/(k+1))=1/3), worst rnd=1/10 (bound 1/3/3=1/9, lower bound r/n=1/12)
+sharp example n=4 k=2 r=1/10: p=1/1000, worst det=1/10 (bound p^(1/(k+1))=1/10), worst rnd=1/31 (bound 1/10/3=1/30, lower bound r/n=1/40)
+sharp example n=4 k=3 r=1/3: p=1/81, worst det=1/3 (bound p^(1/(k+1))=1/3), worst rnd=1/12 (bound 1/3/4=1/12, lower bound r/n=1/12)
+sharp example n=4 k=3 r=1/10: p=1/10000, worst det=1/10 (bound p^(1/(k+1))=1/10), worst rnd=1/40 (bound 1/10/4=1/40, lower bound r/n=1/40)
+random walk N=4: p=3/8 ~ 0.3750; worst det/sqrt(p) k=1: 0.8165; binary-search wrong/sqrt(p): 0.8165
+random walk N=6: p=5/16 ~ 0.3125; worst det/sqrt(p) k=1: 0.6708; binary-search wrong/sqrt(p): 0.6708
+random walk N=8: p=35/128 ~ 0.2734; worst det/sqrt(p) k=1: 0.7171; binary-search wrong/sqrt(p): 0.7171
+random walk N=10: p=63/256 ~ 0.2461; worst det/sqrt(p) k=1: 0.8189; binary-search wrong/sqrt(p): 0.8189
+random trees: {'p0': 278, 'pos': 322, 'p=1': 118, ('n', 2, 'p=1'): 36, 'trees with E-leaves reachable only by support violation': 193, ('n', 3, 'p=1'): 82, 'p<1': 204, ('n', 3, 'p<1'): 126, ('n', 2, 'p<1'): 78}
+largest (worst false blame)/(bound) seen, by (rule,k):
+   ('aggd', 0, 'p<1') 1.0
+   ('aggd', 0, 'p=1') 1.0
+   ('aggd', 1, 'p<1') 1.0
+   ('aggd', 1, 'p=1') 1.0
+   ('aggd', 2, 'p<1') 0.962928
+   ('aggd', 2, 'p=1') 1.0
+   ('aggr', 0, 'p<1') 1.0
+   ('aggr', 0, 'p=1') 1.0
+   ('aggr', 1, 'p<1') 1.0
+   ('aggr', 1, 'p=1') 1.0
+   ('aggr', 2, 'p<1') 0.999996
+   ('aggr', 2, 'p=1') 1.0
+   ('det', 0, 'p<1') 1.0
+   ('det', 0, 'p=1') 1.0
+   ('det', 1, 'p<1') 1.0
+   ('det', 1, 'p=1') 1.0
+   ('det', 2, 'p<1') 0.962928
+   ('det', 2, 'p=1') 1.0
+   ('rnd', 0, 'p<1') 0.865385
+   ('rnd', 0, 'p=1') 0.5
+   ('rnd', 1, 'p<1') 1.0
+   ('rnd', 1, 'p=1') 1.0
+   ('rnd', 2, 'p<1') 0.999996
+   ('rnd', 2, 'p=1') 1.0
+   bs 1.0
+   maxXJ 1.0
+ALL ASSERTIONS PASSED
