@@ -1,8 +1,15 @@
 # Identifying a Deviator in a Coalition: Sharp False-Blame Bounds and an Application to Stochastic Games
 
-Tohid Atashbar. Version v1.0, 12 December 2026. Not yet peer reviewed.
+Tohid Atashbar. Version v1.1, 14 December 2026. Not yet peer reviewed.
 
 Archived on Zenodo: https://doi.org/10.5281/zenodo.25134285 (all versions). Version 1.0: https://doi.org/10.5281/zenodo.25134286 .
+
+Changes from version 1.0. The passage on existence at the end of Section 5 of the paper now says that the problem is
+recorded as open in Neyman's preprint (Section 1.1) and names the theorem of Schiffner (2026), by which every finite stochastic game with public states and realized actions has a uniform
+equilibrium payoff from every initial state. The paragraph on related work in the introduction now relates, for
+one deviator, the deterministic rule of Theorem 1 and the bound of Proposition 3 to Lemma 3.5 of Schiffner's
+paper "Uniform Equilibrium in Finite Stochastic Games". The reference list has two new entries. No theorem,
+proof, number or program was changed.
 
 ## What this is
 
