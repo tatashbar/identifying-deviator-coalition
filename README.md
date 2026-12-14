@@ -2,7 +2,7 @@
 
 Tohid Atashbar. Version v1.1, 14 December 2026. Not yet peer reviewed.
 
-Archived on Zenodo: https://doi.org/10.5281/zenodo.25134285 (all versions). Version 1.0: https://doi.org/10.5281/zenodo.25134286 .
+Archived on Zenodo: https://doi.org/10.5281/zenodo.25134285 (all versions). Version 1.1: https://doi.org/10.5281/zenodo.25204735 . Version 1.0: https://doi.org/10.5281/zenodo.25134286 .
 
 Changes from version 1.0. The passage on existence at the end of Section 5 of the paper now says that the problem is
 recorded as open in Neyman's preprint (Section 1.1) and names the theorem of Schiffner (2026), by which every finite stochastic game with public states and realized actions has a uniform
