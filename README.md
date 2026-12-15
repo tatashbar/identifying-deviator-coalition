@@ -107,8 +107,8 @@ The modeling work in this paper was carried out by the author with the use of tw
 and Claude Fable 5.2 (Anthropic), inside his own AI modeling tool, Economic Modeling Studio ("The Studio"),
 https://github.com/tatashbar/Economic-Modeling-Studio, under the author's direction and step-by-step guidance; the
 blame rule, the bounds, the transfer results and the first version of the text and programs were obtained mainly with
-Astra 6.2; Claude Fable 5.2 carried out the independent checks of the proofs, reran the programs, searched for
-earlier work and made the corrections that came out of the checks. See the section of that name in the paper. The author has read the statements of the results and followed the overall structure of the proofs, but has not checked every argument line by line. The line-by-line verification was delegated to a second AI system, Claude Fable 5.2, which checked the arguments in separate readings and corrected them where needed. The
+Astra 6.2; Claude Fable 5.2 carried out separate checks of the proofs, the programs and the credits to
+earlier work, and made the corrections that came out of the checks. See the section of that name in the paper. The author has read the statements of the results and followed the overall structure of the proofs, but has not checked every argument line by line. The line-by-line verification was delegated to a second AI system, Claude Fable 5.2, which checked the arguments separately and corrected them where needed. The
 author is responsible for the content and for any errors.
 
 The views expressed are those of the author and do not necessarily represent the views of the IMF, its Executive
